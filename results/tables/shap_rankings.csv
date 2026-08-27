@@ -1,0 +1,11 @@
+Feature,Mean_SHAP,Rank
+rainfall_mm,0.00487216,1
+rain_3day,0.0044925115,2
+relative_humidity,0.0043829316,3
+surface_pressure,0.003776081,4
+dewpoint_temp,0.0023492193,5
+wind_speed,0.0020380644,6
+soil_moisture,0.0019432562,7
+rain_7day,0.0015049148,8
+sst_anomaly,0.0010926476,9
+enso_oni,0.00020832296,10

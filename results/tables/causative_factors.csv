@@ -1,0 +1,11 @@
+Rank,Feature,Mean_SHAP,Physical_Meaning,Prevention_Relevance
+1,rainfall_mm,0.00487216,Direct precipitation intensity,High
+2,rain_3day,0.0044925115,Soil saturation from antecedent rainfall,High
+3,relative_humidity,0.0043829316,Atmospheric moisture availability,Medium
+4,surface_pressure,0.003776081,Low pressure indicating storm development,Medium
+5,dewpoint_temp,0.0023492193,Atmospheric moisture content indicator,Medium
+6,wind_speed,0.0020380644,Moisture transport mechanism,Medium
+7,soil_moisture,0.0019432562,Ground water absorption capacity,High
+8,rain_7day,0.0015049148,Extended wet period indicating sustained moisture,High
+9,sst_anomaly,0.0010926476,Sea surface temperature driving cyclonic activity,Medium
+10,enso_oni,0.00020832296,Large-scale climate forcing,Low
