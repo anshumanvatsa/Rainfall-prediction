@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://rainfall-prediction-rho.vercel.app"><img src="https://img.shields.io/badge/🌐_Live_Showcase-rainfall--prediction--rho.vercel.app-22c55e?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
   <b>Study Area:</b> South India (Tamil Nadu & Kerala) &nbsp;|&nbsp;
   <b>Period:</b> 2000–2023 &nbsp;|&nbsp;
   <b>Data:</b> 52,596 real daily records
