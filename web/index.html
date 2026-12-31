@@ -293,6 +293,19 @@ fetch('data.json').then(r=>r.json()).then(D=>{
 });
 
 // gallery
+const FIGS=[
+  ['model_comparison_bar','Performance comparison of all four models'],
+  ['roc_comparison','ROC curves for all four models'],
+  ['confusion_matrix_Hybrid_BiLSTM_XGBoost','Confusion matrix, hybrid BiLSTM + XGBoost'],
+  ['training_history','BiLSTM loss curves, training vs validation'],
+  ['rsi_timeseries','Risk Score Index over time'],
+  ['risk_distribution_pie','Share of station-days at each risk level'],
+  ['shap_summary','SHAP global feature importance'],
+  ['shap_beeswarm','SHAP beeswarm: impact of each sample'],
+  ['shap_force_33','SHAP force plot for a single event'],
+  ['feature_correlation','Correlation between input features'],
+  ['rainfall_distribution','Distribution of daily rainfall']
+];
 const gal=document.getElementById('gallery');
 FIGS.forEach(([f,c])=>gal.insertAdjacentHTML('beforeend',`<figure data-src="figures/${f}.png"><img loading="lazy" src="figures/${f}.png" alt="${c}"/><figcaption>${c}</figcaption></figure>`));
 const lb=document.getElementById('lb');
